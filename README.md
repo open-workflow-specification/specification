@@ -172,7 +172,7 @@ See the project's Code of Conduct [here](code-of-conduct.md).
 
 The Open Workflow Specification team meets weekly, every Thursday at 9AM ET (USA Eastern Time).
 
-To register for meetings please visit the [CNCF Community Calendar](https://tockify.com/cncf.public.events/monthly?search=open%20workflow).
+To register for meetings please visit the [CNCF Community Calendar](https://zoom-lfx.platform.linuxfoundation.org/meetings/openworkflow?view=week).
 
 You can register for individual meetings or for the entire series.
 
